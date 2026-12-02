@@ -12,7 +12,10 @@
    - زر التجميد (Freeze) لتجميد العرض فقط مع استمرار التسجيل.
    - زر إعادة الضبط (Reset) لإرجاع الإعدادات للوضع الافتراضي.
 4. استوديو المؤثرات الصوتية وتحسين الصوت (AudioEnhancer.kt):
-   - Noise Reduction مع تحكم كامل بالشدة (0-100%).
+   -       - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
    - Equalizer ثلاثي النطاقات (Bass 130Hz, Mid 1100Hz, Treble 6500Hz).
    - Voice Compressor لموازنة درجات الصوت التلقائية.
    - Speech Clarity / Presence لتعزيز وضوح مخارج الحروف.
